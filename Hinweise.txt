@@ -1,0 +1,101 @@
+﻿Gemeindelexikon für deutsche und englische Untertitel
+Ausgabe mit Versindex
+
+Die enthaltene glossary.json ist eine vollständige Alternative zur Standardfassung.
+Beide Fassungen verwenden die bisherigen Felder rules und entries und enthalten
+die sechs ursprünglichen Einträge sowie die drei festen Regeln unverändert.
+
+Einrichtung
+
+1. Sichere die vorhandene glossary.json, etwa als glossary.backup.json.
+2. Entpacke die ZIP-Datei in einen separaten Ordner. Wähle eine Fassung.
+3. Kopiere deren glossary.json in den Ordner Audio_to_subtitle an die bisherige
+   Stelle und starte die Anwendung neu. Füge die beiden Fassungen nicht zusammen.
+4. Teste eine kurze Aufnahme mit Namen, Gebet und einer gesprochenen Bibelstelle.
+   Vergleiche Laufzeit und Erkennungsqualität bei identischem Ton. Falls die
+   Suche zu langsam wird, verwende wieder die Standardfassung.
+
+Was ist enthalten?
+
+  2.201 Begriffe, Wendungen und Buchnamen, einschließlich der ursprünglichen sechs
+  1.189 Kapitel in 66 Büchern
+ 31.171 einzelne Versadressen mit deutschen Sprechvarianten
+    157 zusätzliche Versbereiche
+ 34.718 Einträge insgesamt
+
+Die Standardfassung umfasst dieselben 2.201 Begriffe und alle Kapitel.
+Dazu kommen 512 ausgewählte Einzelverse und die 157 Versbereiche. Diese
+669 Stellen haben in beiden Fassungen thematische Suchwörter. Die übrigen
+Einzelverse enthalten allgemeine Suchbegriffe zum Buch und die Referenz.
+Einzelverse und Versbereiche enthalten keine ausgeschriebenen Bibeltexte.
+
+Was die Felder bedeuten
+
+term         Vorgeschlagene Schreibweise im deutschen Untertitel
+aliases      Mögliche Verhörer, alternative Schreibweisen oder gesprochene Zahlen
+context      Deutsche Wörter, die zu diesem Begriff oder dieser Stelle passen
+en           Englische Übersetzung für den angegebenen Zusammenhang
+replace_en   Bisherige Ersetzungen für den Eintrag Gemeinde
+rules        Drei unveränderte feste Ersetzungen
+
+Die neuen Varianten sind Vorschläge. Sie stammen nicht aus Aufnahmen eurer
+Gemeinde. Verwende sie mit Kontext und Wortgrenzen. Bei Überschneidungen ist
+der längere passende Ausdruck meist genauer, etwa bei „1. Johannes“ gegenüber
+„Johannes“ oder bei „Johannes 3,16“ gegenüber „Johannes 3“.
+Eine Übersetzung wie „Jude“ für das Buch Judas bezieht sich auf den Buchnamen.
+Für den Jünger gibt es den eigenen Eintrag „Judas Ischariot“.
+
+Beispiele für einen Test mit eurer Aufnahme
+
+„Jesus betet im Garten Gasse Mane am Ölberg.“              → Gethsemane
+„Der König Nebukad Nezar ließ ein Standbild aufrichten.“    → Nebukadnezar
+„Wir segnen euch im Nahmen des Herrn.“                     → im Namen des Herrn
+„Wir feiern das Abend Mahl und brechen das Brot.“           → Abendmahl
+„Vierter Mose sechs vierundzwanzig bis sechsundzwanzig“    → 4. Mose 6,24–26
+„Erster Korinther dreizehn dreizehn“                       → 1. Korinther 13,13
+„Johannes Kapitel drei Vers sechzehn“                      → Johannes 3,16
+
+Bibelstellen und Grenzen
+
+Die Buchnamen orientieren sich an der Schlachter 2000. Bei der Übersetzung
+einer Referenz ändern sich Buchname und Interpunktion, die deutsche Zählung
+bleibt erhalten. Das dient der Wiedergabe der gesprochenen Quellenangabe.
+Wenn ihr in der World English Bible nachschlagt, können Nummern abweichen.
+Zum Beispiel steht die Ausgießung des Geistes in der Schlachter 2000 in
+Joel 3,1 und in der World English Bible in Joel 2:28.
+
+https://www.schlachterbibel.de/de/bibel/joel/3/
+https://ebible.org/engwebp/JOL02.htm
+
+Automatisches Erkennen freier Bibelzitate erfordert eine zusätzliche Textsuche.
+Die Wirkung von aliases und context hängt vom Suchcode eurer Anwendung ab.
+Der Index wurde als JSON geprüft. Die Windows-Anwendung und eure Audioaufnahmen
+standen für einen Test nicht zur Verfügung.
+
+Bibeltexte und Downloads
+
+Schlachter 2000 online, Genfer Bibelgesellschaft
+https://www.schlachterbibel.de/de/bibel/
+
+Schlachter 2000, Altes und Neues Testament, kostenpflichtige PDF bei CLV
+https://clv.de/DOWNLOAD-Schlachter-2000-Altes-Testament-Neues-Testament/255034444
+
+Schlachter 1951, vollständige deutsche PDF bei eBible
+https://ebible.org/pdf/deu1951/deu1951_a4.pdf
+
+World English Bible, Protestant Edition, vollständige englische PDF bei eBible
+https://ebible.org/pdf/engwebp/engwebp_all.pdf
+
+Grundlage und Prüfung der Zahlen
+
+Die Kapitelgrenzen beruhen auf der Versstatistik bei etgladium. Die Buchsummen
+wurden für alle 66 Bücher gegen LogoStats für Schlachter 2000 geprüft.
+Prediger 4, Jesaja 8 und Daniel 3 wurden anhand der jeweiligen Kapitel
+angepasst. Es wurde kein automatischer Einzelabgleich mit einem Volltext
+der Schlachter 2000 vorgenommen.
+
+https://www.etgladium.de/wp-content/uploads/2021/08/Versstatistik-der-gesamten-Bibel-.pdf
+https://logostats.org/en/versification-systems/vsy_QZCRQT58Y84R
+https://www.schlachterbibel.de/de/bibel/prediger/4/
+https://www.schlachterbibel.de/de/bibel/jesaja/8/
+https://www.schlachterbibel.de/de/bibel/daniel/3/

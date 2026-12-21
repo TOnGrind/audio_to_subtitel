@@ -1,0 +1,11 @@
+{
+  "clip_seconds": 8.0,
+  "overlap_seconds": 0.4,
+  "silence_seconds": 0.4,
+  "top_k": 5,
+  "quote_score": 88,
+  "quote_margin": 7,
+  "review_score": 72,
+  "phrase_score": 94,
+  "history_sentences": 3
+}
